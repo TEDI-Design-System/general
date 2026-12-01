@@ -4,9 +4,9 @@
 
 ## Attachment-komponent
 - Laiendatavus vajab varajast lahendust: praegu üks attachment, tulevikus võib vaja minna mitut; lahendus peaks vältima kogu komponendi ümbertegemist (kaalutakse kaardilaadset attachmenti lisainfoga).
-- Dokumendiliigi kuvamine vajab täpsustamist: liik määratakse pärast üleslaadimist, hiljem valikud piiratumad; otsustada, kus salvestatud liiki kuvada (attachmenti kirjelduses vs dokumentide vaates).
-- Kasutusmure: placeholder ei näita valitut piisavalt selgelt ja tühistamine on keeruline (eriti eri dokumendiliikide korral) — label aitaks arusaadavust.
-- Projektivajadus üle kontrollida (Kristeli projektis veel ei ilmnenud; R&K ja RENCO projektides võib olla) — Raul Kristian Piirojale kirjutatakse sisendi kogumiseks.
+- Dokumendiliigi kuvamine vajab täpsustamist: liik määratakse pärast üleslaadimist, hiljem valikud piiratumad; otsustada, kus salvestatud liiki kuvada (attachmenti kirjelduses/küljes vs dokumentide vaates).
+- Kasutusmure: placeholder ei näita piisavalt selgelt mille kohta väli käib kui väärtus on valitud ja tühistamine on keeruline (eriti eri dokumendiliikide korral) — label aitaks arusaadavust.
+- Projektivajadus üle kontrollida (Kristeli projektis veel ei ilmnenud; RMK projektis võib olla).
 
 ## Releasitud komponendid
 - Detsembri-release 17. detsembril (jõulude tõttu varem); disainikoosolek viiakse release'i järgsesse aega.
