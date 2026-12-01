@@ -50,5 +50,5 @@
 - Ühtlustada komponentide esitlus (tabelipõhine omaduste/värvide kuvamine) ja täiendada valitud olekuid (hover/active/focus, sh checkbox ja checkbox card).
 - Lisada Skip-to-content komponent.
 - Lihtsustada dropdown/menüü lahendust; otsustada nimetus (dropdown vs menu) ja kollaps-nupu noole käitumine.
-- Hinnata graafikute lisamist TEDI-sse (TEDI sisse vs väline teek, seni eelistus Vissix) ja arutada arendusega.
+- Hinnata graafikute lisamist TEDI-sse (TEDI sisse vs väline teek, seni eelistus VisX) ja arutada arendusega.
 - Lisada pop-overi taustale tumedama kihi/varju võimalus ja avada GitHubi diskussioon. (eelmisest)
