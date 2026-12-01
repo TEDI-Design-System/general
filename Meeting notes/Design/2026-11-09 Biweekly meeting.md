@@ -40,7 +40,7 @@
 - Kaardinupule kaalutakse täiendavat varju (esmalt parandada gradient ja MVP lahendus).
 
 ## Koosolekute korraldus
-- Disaini koosolekute sagedus vaadatakse üle (praegu üle nädala, 15–20 osalejat); kaalutakse kord kuus formaati, seotud tarnetsükliga (tarne iga kuu viimasel neljapäeval → koosolek esimesel esmaspäeval).
+- Disaini koosolekute sagedus vaadatakse üle (praegu üle nädala, 5–20 osalejat); kaalutakse kord kuus formaati, seotud tarnetsükliga (tarne iga kuu viimasel neljapäeval → koosolek esimesel esmaspäeval).
 - Võimalik kaheosaline rütm (TEDI tarnejagamine + projektide küsimused/sisend); lõplikku sagedust ei otsustatud, tagasiside kogutakse küsitlusega.
 
 # Otsused
